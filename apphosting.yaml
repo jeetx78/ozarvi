@@ -1,0 +1,13 @@
+runConfig:
+  minInstances: 0
+  maxInstances: 3
+  concurrency: 40
+  cpu: 1
+  memoryMiB: 512
+
+env:
+  - variable: NEXT_PUBLIC_CONTACT_EMAIL
+    value: hello@ozarvi.com
+    availability:
+      - BUILD
+      - RUNTIME
