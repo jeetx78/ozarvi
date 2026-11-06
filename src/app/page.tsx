@@ -39,8 +39,8 @@ const approach = [
 ];
 
 const contacts = [
-  { number: "+91 92105 00410", raw: "919210500410", label: "PHONE / WHATSAPP" },
-  { number: "+91 95048 59134", raw: "919504859134", label: "PHONE / WHATSAPP" },
+  { number: "+91 0000000000", raw: "910000000000", label: "PHONE / WHATSAPP" },
+  { number: "+91 0000000000", raw: "91000000000", label: "PHONE / WHATSAPP" },
 ];
 
 export default function Home() {
@@ -190,7 +190,7 @@ export default function Home() {
       </section>
 
       <section id="about" className="about section-pad">
-        <div className="about-label"><span className="section-kicker">06 / WHY OZARVI</span><div className="about-symbol"><Image src="/ozarvi-symbol.png" alt="" width={70} height={62} /></div></div>
+        <div className="about-label"><span className="section-kicker">06 / WHY OZARVI</span><div className="about-symbol"></div></div>
         <motion.div className="about-copy" {...reveal}><h2>Technology for a reason.<br /><em>Engineering with intent.</em></h2>
           <p>We don&apos;t believe in technology for technology&apos;s sake.</p>
           <p>We started OZARVI with a simple idea: businesses shouldn&apos;t have to adapt themselves around inefficient systems.</p>

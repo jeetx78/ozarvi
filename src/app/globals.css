@@ -175,12 +175,11 @@ a {
 
 
 .brand-image {
+  background: transparent !important;
 
-  width: 100%;
-
-  height: auto;
 
   object-fit: contain;
+  mix-blend-mode: normal;
 
 }
 
@@ -560,9 +559,9 @@ a {
 
   place-items: center;
 
-  background: radial-gradient(circle at 30% 24%, #ff8b4d 0, #fa4c12 35%, #b92b04 100%);
+  background: transparent;
 
-  box-shadow: inset -18px -20px 35px rgba(83, 15, 0, .35), inset 10px 10px 20px rgba(255, 192, 145, .4), 0 35px 90px rgba(240, 68, 10, .32);
+  box-shadow:none;
 
   transform: rotate(-12deg);
 
@@ -576,7 +575,6 @@ a {
 
   height: auto;
 
-  filter: brightness(0) invert(1);
 
   transform: rotate(12deg);
 
@@ -1888,13 +1886,14 @@ a {
 
   height: 115px;
 
-  background: var(--paper);
+  background: transparent !important;
 
   display: grid;
 
   place-items: center;
 
-  border-radius: 28px 12px 28px 12px;
+  border:none;
+  box-shadow:none;
 
 }
 
@@ -1902,9 +1901,11 @@ a {
 
 .about-symbol img {
 
-  width: 65px;
+  width: 100%;
 
   height: auto;
+  object-fit: contain;
+  background: transparent !important;
 
 }
 
@@ -2247,8 +2248,10 @@ a {
 
 
 .footer-brand img {
+  background: transparent !important;
 
   object-fit: contain;
+  mix-blend-mode: normal;
 
 }
 
