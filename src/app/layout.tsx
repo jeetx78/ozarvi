@@ -1,40 +1,40 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import {SiteShell} from "../components/site";
 
 const siteUrl = "https://ozarvi.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "OZARVI | Engineering What's Next",
-    template: "%s | OZARVI",
+    default: "Ozarvi Technologies | Enterprise Software, AI & Digital Commerce",
+    template: "%s | Ozarvi Technologies",
   },
   description:
-    "OZARVI is an independent technology company building intelligent software, digital products and scalable technology solutions.",
+    "Ozarvi Technologies delivers enterprise software engineering, applied AI, digital commerce, automation and cloud modernisation solutions.",
   keywords: [
-    "OZARVI",
+    "Ozarvi Technologies",
+    "Enterprise Commerce",
+    "HCL Commerce",
     "Software Engineering",
     "Artificial Intelligence",
     "Business Automation",
     "Cloud Infrastructure",
     "Technology Consulting",
   ],
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     type: "website",
     url: siteUrl,
-    siteName: "OZARVI",
-    title: "OZARVI | Engineering What's Next",
+    siteName: "Ozarvi Technologies",
+    title: "Ozarvi Technologies | Enterprise Software, AI & Digital Commerce",
     description:
-      "Software, applied AI and automation engineered around real business problems.",
+      "Enterprise software, AI and commerce engineering for digital transformation.",
     images: [
       {
-        url: "/ozarvi-wordmark.png",
+        url: "/ozarvi-technologies.webp",
         width: 729,
-        height: 166,
-        alt: "OZARVI",
+        height: 217,
+        alt: "Ozarvi Technologies",
       },
     ],
   },
@@ -51,7 +51,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body><SiteShell>{children}</SiteShell></body>
     </html>
   );
 }
